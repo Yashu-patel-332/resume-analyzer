@@ -5,6 +5,9 @@ const dotenv = require("dotenv")
 const cookieParser = require("cookie-parser")
 const path = require("path")
 const connectDB = require("./database/db.js")
+const dns = require("dns")
+
+dns.setServers(["1.1.1.1", "8.8.8.8"])
 
 require("dotenv").config()
 
@@ -23,7 +26,7 @@ app.use(express.static(path.join(__dirname, "public")))
 app.use(express.static("public"));
 
 
-const port = 3000
+
 
 app.get("/", (req, res) => {
     res.render("index")
@@ -32,7 +35,7 @@ app.get("/", (req, res) => {
 app.use("/", require("./routes/userRoutes.js"))
 app.use("/", require("./routes/resume.js"))
 
-app.listen(port, () => {
-    console.log(`Server is running on http://localhost:${port}`)
+app.listen(process.env.PORT, () => {
+    console.log(`Server is running on http://localhost:${process.env.PORT}`)
     connectDB()
 })
