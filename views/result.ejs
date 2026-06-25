@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis Result</title>
+    <link rel="stylesheet" href="result.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>Resume Analyser</h2>
+
+        <div class="link">
+            <a href="/dashboard">Dashboard</a>
+            <a href="/upload-resume">Upload Resume</a>
+            <a href="/logout">Logout</a>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <h1>📊 Resume Analysis Result</h1>
+
+        <div class="score-card">
+            <h2>ATS Score</h2>
+            <h3>
+                <%= resume.atsScore %>%
+            </h3>
+        </div>
+
+        <div class="skills-section">
+
+            <div class="skill-box">
+                <h2>✅ Matched Skills</h2>
+
+                <ul>
+                    <% resume.matchedSkills.forEach(skill=> { %>
+                        <li>
+                            <%= skill %>
+                        </li>
+                        <% }) %>
+                </ul>
+            </div>
+
+            <div class="skill-box">
+                <h2>❌ Missing Skills</h2>
+
+                <ul>
+                    <% resume.missingSkills.forEach(skill=> { %>
+                        <li>
+                            <%= skill %>
+                        </li>
+                        <% }) %>
+                </ul>
+            </div>
+
+        </div>
+
+        <a href="/upload-resume" class="btn">Analyze Another Resume</a>
+
+    </div>
+
+</body>
+
+</html>

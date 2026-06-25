@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Resume</title>
+    <link rel="stylesheet" href="upload-resume.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>Resume Analyser</h2>
+
+        <div class="link">
+            <a href="/dashboard">Dashboard</a>
+            <a href="/upload-resume">Upload Resume</a>
+            <a href="/logout">Logout</a>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <h1>📄 Upload Your Resume</h1>
+
+        <p>
+            Upload your resume and let our AI analyze it instantly.
+            Get ATS score, identify missing skills, and improve your
+            chances of getting shortlisted by recruiters.
+        </p>
+
+        <form action="/upload-resume" method="post" enctype="multipart/form-data">
+            <input type="file" name="resume" accept=".pdf,.doc,.docx" required>
+            <button type="submit">🚀 Analyze Resume</button>
+        </form>
+
+        <div class="tips">
+            <h3>Tips:</h3>
+            <ul>
+                <li>Upload PDF or DOC/DOCX files only.</li>
+                <li>Use an updated resume for accurate results.</li>
+                <li>Include your latest skills and experience.</li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

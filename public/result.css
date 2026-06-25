@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+/* Navbar */
+
+.navbar {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+}
+
+.navbar h2 {
+    color: #38bdf8;
+}
+
+.link {
+    display: flex;
+    gap: 25px;
+}
+
+.link a {
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+}
+
+.link a:hover {
+    color: #38bdf8;
+}
+
+/* Container */
+
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+
+    border-radius: 20px;
+    text-align: center;
+}
+
+.container h1 {
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+
+/* ATS Score */
+
+.score-card {
+    width: 250px;
+    margin: 0 auto 40px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(56, 189, 248, 0.15);
+}
+
+.score-card h3 {
+    font-size: 50px;
+    color: #38bdf8;
+    margin-top: 15px;
+}
+
+/* Skills */
+
+.skills-section {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.skill-box {
+    flex: 1;
+    min-width: 300px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.skill-box h2 {
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+.skill-box ul {
+    padding-left: 20px;
+}
+
+.skill-box li {
+    margin-bottom: 10px;
+    color: #cbd5e1;
+}
+
+/* Button */
+
+.btn {
+    display: inline-block;
+    margin-top: 35px;
+    text-decoration: none;
+    background: #38bdf8;
+    color: black;
+    padding: 14px 25px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+/* Responsive */
+
+@media(max-width:768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .container h1 {
+        font-size: 30px;
+    }
+}

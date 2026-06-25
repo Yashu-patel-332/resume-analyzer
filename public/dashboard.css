@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+/* Navbar */
+
+.navbar {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar h2 {
+    color: #38bdf8;
+    font-size: 30px;
+}
+
+.link {
+    display: flex;
+    gap: 25px;
+}
+
+.link a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: .3s;
+}
+
+.link a:hover {
+    color: #38bdf8;
+}
+
+/* Main Container */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, .3);
+}
+
+.container h1 {
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+.container h2 {
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+/* Upload Button */
+
+.container>a {
+    text-decoration: none;
+    display: inline-block;
+    background: #38bdf8;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 18px;
+    margin-bottom: 30px;
+    transition: .3s;
+}
+
+.container>a:hover {
+    transform: translateY(-4px);
+}
+
+/* Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+th,
+td {
+    padding: 18px;
+    text-align: center;
+}
+
+th {
+    background: rgba(56, 189, 248, 0.2);
+    color: #38bdf8;
+}
+
+tr {
+    background: rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+tr:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Delete Button */
+
+td a {
+    text-decoration: none;
+    background: #ef4444;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+td a:hover {
+    opacity: .8;
+}
+
+/* Responsive */
+
+@media(max-width:768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .link {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .container {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .container h1 {
+        font-size: 28px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
